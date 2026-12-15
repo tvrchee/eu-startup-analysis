@@ -1,0 +1,16 @@
+# Packages imported in AD_GroupM_Notebook.ipynb
+pandas>=2.1          # DataFrame.style.map is used for the highlighted loading tables
+numpy
+scikit-learn<1.8     # factor_analyzer 0.5.1 passes force_all_finite, which scikit-learn 1.8 removed
+scipy
+factor_analyzer
+pingouin
+matplotlib
+seaborn
+
+# Needed at runtime but not imported directly
+openpyxl             # engine used by pd.read_excel for AD_GroupM_Dataset.xlsx
+jinja2               # required by pandas Styler
+
+# To open and run the notebook
+notebook

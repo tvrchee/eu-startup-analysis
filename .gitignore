@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*_executed.ipynb
+
+# Virtual environments and local settings
+.venv/
+venv/
+env/
+.env
+.python-version
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock files created while a file is open in Excel, Word or PowerPoint
+~$*
+
+# Archives (the folder snapshots are not part of the repository)
+*.zip
+
+# Keep the data, figures and flags tracked
+!AD_GroupM_Dataset.xlsx
+!assets/
+!flags/
