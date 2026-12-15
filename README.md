@@ -202,12 +202,4 @@ The notebook was last run on Python 3.14. A clean run in a fresh environment bui
 
 Group project for the Data Analysis course (2026/2027) at NOVA Information Management School (NOVA IMS), Universidade Nova de Lisboa, delivered in December 2026 by Group M.
 
-| Contributor | GitHub | LinkedIn |
-|---|---|---|
-| Elena Sofia Grimaldi | [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME) |
-| Essanjo Quissanga | [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME) |
-| Fernanda Torquetto | [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME) |
-| Francesco Turchetto | [@tvrchee](https://github.com/tvrchee) | [LinkedIn](https://www.linkedin.com/in/USERNAME) |
-| Guilherme Sousa | [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME) |
-
 The code in this repository is released under the MIT License. The indicator data come from Eurostat and the OECD and remain subject to their reuse policies; cite the original sources when reusing them.
